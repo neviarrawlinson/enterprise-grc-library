@@ -51,6 +51,6 @@ This policy will be reviewed annually or upon changes in remote work strategy, i
 
 ## References
 
-- ISO/IEC 27001 Annex A.6.2: Mobile Devices and Teleworking
+- ISO/IEC 27001:2022 Annex A.6.7: Remote working, and A.8.1: User endpoint devices
 - NIST SP 800-46 Rev. 2: Guide to Enterprise Telework, Remote Access, and BYOD Security
 - CIS Controls v8 – Control 12: Network Infrastructure Management

@@ -7,7 +7,7 @@ NIST Special Publication 800-53 provides a comprehensive set of security and pri
 ## What Is NIST SP 800-53?
 
 - Developed by the **National Institute of Standards and Technology (NIST)**
-- Defines **20+ control families** for safeguarding information and systems
+- Defines **20 control families** for safeguarding information and systems
 - Used by federal agencies and private-sector entities seeking a strong security baseline
 
 ---

@@ -8,7 +8,7 @@ Use this template to plan, perform, and document your control tests for audit or
 
 - **Control ID:**  
 - **Control Description:**  
-- **Framework Mapping:** (e.g., SOC 2 CC6.6, ISO 27001 A.9.2.3)  
+- **Framework Mapping:** (e.g., SOC 2 CC6.6, ISO 27001:2022 A.8.2)  
 - **Control Owner:**  
 - **Frequency:** (e.g., quarterly, annual)  
 - **Testing Period:**  

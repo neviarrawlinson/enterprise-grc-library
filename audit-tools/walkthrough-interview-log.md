@@ -12,7 +12,7 @@ This template is used to document system walkthroughs, stakeholder interviews, a
 - **Department:**  
 - **System or Process:**  
 - **Control(s) Discussed:**  
-- **Framework Alignment:** (e.g., ISO 27001 A.12.1.2, SOC 2 CC6.2)
+- **Framework Alignment:** (e.g., ISO 27001:2022 A.8.32, SOC 2 CC8.1)
 
 ---
 

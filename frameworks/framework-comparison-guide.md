@@ -11,7 +11,7 @@ Understanding the differences and overlaps between common GRC frameworks helps o
 | **Origin**                       | International (ISO)              | U.S. (NIST)                              | U.S. (AICPA)                               |
 | **Purpose**                      | Certifiable ISMS standard        | Voluntary risk management framework     | Attestation report on controls             |
 | **Focus**                        | Information security             | Cybersecurity risk management            | Trust Services Criteria (security, etc.)  |
-| **Structure**                    | 93 controls in 4 domains         | 5 functions, 23 categories, 108 subcats  | 5 Trust Service Principles                 |
+| **Structure**                    | 93 Annex A controls in 4 themes  | 6 functions, 22 categories, 106 subcats (CSF 2.0) | 5 Trust Services Categories                |
 | **Certifiable**                  | Yes                              | No                                       | No (but report is audited)                |
 | **Audit Evidence Required**      | Yes – internal and external      | Recommended internally                   | Yes – external CPA firm                    |
 | **Popular In**                   | Global                           | U.S. Government and commercial           | U.S. SaaS and tech companies               |

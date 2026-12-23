@@ -73,6 +73,6 @@ This policy is reviewed annually or upon significant system or organizational ch
 
 ## References
 
-- ISO/IEC 27001 Annex A.9: Access Control
+- ISO/IEC 27001:2022 Annex A.5.15 to A.5.18 (access control and identity), A.8.2 to A.8.5 (privileged access, information access, source code, authentication)
 - NIST SP 800-53 Rev. 5: AC Family Controls
 - SOC 2: Common Criteria CC6 – Logical and Physical Access Controls

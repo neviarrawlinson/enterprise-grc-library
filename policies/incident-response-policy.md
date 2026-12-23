@@ -90,6 +90,6 @@ Reviewed annually or after any major security event.
 
 ## References
 
-- ISO/IEC 27001 Annex A.16: Information Security Incident Management
-- NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide
-- SOC 2: Common Criteria CC7 – Incident Management
+- ISO/IEC 27001:2022 Annex A.5.24 to A.5.28 (incident management) and A.6.8 (event reporting)
+- NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management
+- SOC 2: Common Criteria CC7 – System Operations
