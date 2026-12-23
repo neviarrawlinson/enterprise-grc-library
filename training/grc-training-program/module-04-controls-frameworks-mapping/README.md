@@ -45,13 +45,13 @@ Why map controls?
 - Simplifies audits across multiple standards
 - Builds unified compliance strategies
 
-### Example: ISO 27001 vs NIST 800-53 Mapping
+### Example: ISO 27001:2022 vs NIST 800-53 Mapping
 
 | ISO 27001 Control | Description                       | NIST 800-53 Control |
 |-------------------|-----------------------------------|---------------------|
-| A.9.2.3           | Management of privileged access   | AC-6, AC-17         |
-| A.12.4.1          | Logging and monitoring            | AU-2, AU-6          |
-| A.14.1.2          | Secure transmission of data       | SC-12, SC-13        |
+| A.8.2             | Privileged access rights          | AC-2, AC-6          |
+| A.8.15            | Logging                           | AU-2, AU-6, AU-12   |
+| A.8.24            | Use of cryptography               | SC-12, SC-13        |
 
 Refer to: `control-mapping/iso27001-annex-a-vs-nist-800-53.md`
 

@@ -53,5 +53,5 @@ This policy shall be reviewed annually or when significant changes occur in syst
 ## References
 
 - NIST SP 800-63B
-- ISO/IEC 27001 Annex A.9: Access Control
+- ISO/IEC 27001:2022 Annex A.5.17: Authentication information, and A.8.5: Secure authentication
 - CIS Controls v8 – Control 5 (Account Management)

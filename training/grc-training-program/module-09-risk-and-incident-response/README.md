@@ -62,7 +62,7 @@ By the end of this module, learners will be able to:
 
 ## Further Reading
 
-- NIST 800-61: Computer Security Incident Handling Guide
+- NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management
 - ISO/IEC 27035: Information Security Incident Management
 - Atlassian Postmortem Guide: https://www.atlassian.com/incident-management/postmortem
 

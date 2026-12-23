@@ -45,10 +45,10 @@ Each control in your library should include:
 
 Mapping your controls to external frameworks helps demonstrate compliance. Examples:
 
-| Control ID | Control Title           | ISO 27001 | NIST CSF | SOC 2 |
+| Control ID | Control Title           | ISO 27001:2022 | NIST CSF 2.0 | SOC 2 |
 |------------|--------------------------|-----------|-----------|--------|
-| CL-001     | User Access Reviews      | A.9.2.5   | PR.AC-4  | CC6.1 |
-| CL-002     | Security Awareness Training | A.7.2.2 | PR.AT-1  | CC1.4 |
+| CL-001     | User Access Reviews      | A.5.18    | PR.AA-05 | CC6.2, CC6.3 |
+| CL-002     | Security Awareness Training | A.6.3   | PR.AT-01 | CC1.4 |
 
 👉 View examples in the [control-mapping](../../control-mapping) folder.
 
