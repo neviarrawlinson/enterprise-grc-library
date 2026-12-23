@@ -18,20 +18,26 @@ This policy applies to:
 
 ## Policy Requirements
 
-| Control Area         | Requirement                                                                 |
-|----------------------|------------------------------------------------------------------------------|
-| **Password Length**  | Minimum of 12 characters                                                     |
-| **Complexity**       | Must include uppercase, lowercase, number, and special character            |
-| **Reuse Limit**      | Cannot reuse any of the last 5 passwords                                    |
-| **Expiration**       | Passwords must be changed at least every 90 days                            |
-| **Lockout**          | Account locked after 5 failed login attempts                                |
-| **Storage**          | Passwords must be hashed and salted using modern cryptographic techniques   |
-| **Multi-Factor Auth**| MFA required for privileged or remote system access                         |
+| Control Area | Requirement |
+|--------------|-------------|
+| **Password Length** | Minimum of 15 characters when a password is the only factor, or 12 characters when it is used with MFA. Systems must accept passwords of at least 64 characters |
+| **Allowed Characters** | All printable characters and spaces are allowed. Systems must not require a mix of uppercase, lowercase, numbers, or special characters |
+| **Blocked Passwords** | New passwords must be checked against a list of common, expected, and compromised passwords, and rejected if they match. The user must be told why |
+| **Reuse Limit** | Cannot reuse any of the last 5 passwords |
+| **Password Changes** | Passwords must be changed when there is evidence of compromise. Scheduled changes, such as every 90 days, must not be required for user accounts |
+| **Password Managers** | Systems must allow password managers and autofill, and should allow pasting |
+| **Hints and Security Questions** | Password hints visible before sign-in and security questions must not be used |
+| **Lockout** | Account locked after 5 failed login attempts |
+| **Storage** | Passwords must be salted and hashed with an approved password hashing scheme |
+| **Multi-Factor Auth** | MFA required for privileged or remote system access |
+
+Service account credentials are rotated as set out in the [Access Control Policy](access-control-policy.md). If a contract, regulation, or standard that applies to you requires scheduled password changes or character rules, follow it for the systems in scope and record the reason.
 
 ---
 
 ## Best Practices
 
+- Use a long passphrase made of several unrelated words
 - Avoid using common words or patterns (e.g., “Password123!”)
 - Use a password manager to generate and store secure credentials
 - Do not write down or share passwords with others
@@ -52,6 +58,6 @@ This policy shall be reviewed annually or when significant changes occur in syst
 
 ## References
 
-- NIST SP 800-63B
+- [NIST SP 800-63B-4](https://csrc.nist.gov/pubs/sp/800/63/b/4/final): Digital Identity Guidelines: Authentication and Authenticator Management (2025)
 - ISO/IEC 27001:2022 Annex A.5.17: Authentication information, and A.8.5: Secure authentication
 - CIS Controls v8 – Control 5 (Account Management)
