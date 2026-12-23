@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This policy defines the requirements and responsibilities for accessing ClearCaptions’ internal systems remotely to ensure secure connectivity and prevent unauthorized access to sensitive data.
+This policy defines the requirements and responsibilities for accessing the organization's internal systems remotely to ensure secure connectivity and prevent unauthorized access to sensitive data.
 
 ---
 
@@ -10,7 +10,7 @@ This policy defines the requirements and responsibilities for accessing ClearCap
 
 This policy applies to:
 
-- All employees, contractors, and third-party users who access ClearCaptions systems remotely
+- All employees, contractors, and third-party users who access the organization's systems remotely
 - All devices (company-owned or BYOD) used to access internal systems from remote locations
 
 ---

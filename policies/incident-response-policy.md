@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This policy outlines the structure and procedures for identifying, reporting, responding to, and recovering from information security incidents that may impact ClearCaptions systems or data.
+This policy outlines the structure and procedures for identifying, reporting, responding to, and recovering from information security incidents that may impact the organization's systems or data.
 
 ---
 
@@ -11,7 +11,7 @@ This policy outlines the structure and procedures for identifying, reporting, re
 Applies to:
 
 - All employees, contractors, and vendors
-- All systems, services, and data managed by or on behalf of ClearCaptions
+- All systems, services, and data managed by or on behalf of the organization
 - Any incident involving unauthorized access, disclosure, disruption, or modification of information assets
 
 ---

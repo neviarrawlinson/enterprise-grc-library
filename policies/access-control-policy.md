@@ -2,7 +2,7 @@
 
 ## Purpose
 
-To ensure that access to ClearCaptions’ systems and data is granted based on the principle of least privilege and is managed securely throughout the user lifecycle.
+To ensure that access to the organization's systems and data is granted based on the principle of least privilege and is managed securely throughout the user lifecycle.
 
 ---
 

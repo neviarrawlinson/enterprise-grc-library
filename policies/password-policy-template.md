@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This policy defines the minimum password requirements to ensure the protection of ClearCaptions systems and data from unauthorized access. It applies to all employees, contractors, and third-party users who access company systems.
+This policy defines the minimum password requirements to ensure the protection of the organization's systems and data from unauthorized access. It applies to all employees, contractors, and third-party users who access company systems.
 
 ---
 
@@ -11,7 +11,7 @@ This policy defines the minimum password requirements to ensure the protection o
 This policy applies to:
 
 - All systems that require user authentication
-- All personnel using ClearCaptions-owned or managed systems
+- All personnel using organization-owned or managed systems
 - All third-party vendors or service accounts with access to internal systems
 
 ---

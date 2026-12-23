@@ -61,7 +61,7 @@ Version: 1.2
 Last Updated: 2025-07-12  
 
 Steps:
-1. Submit change in Jira via CMCC project
+1. Submit change in Jira via the change management project
 2. Attach implementation plan, QA validation, risk summary
 3. Obtain manager approval
 4. Present at CAB or note as pre-approved change
