@@ -29,7 +29,7 @@ This policy applies to:
 | **Hints and Security Questions** | Password hints visible before sign-in and security questions must not be used |
 | **Lockout** | Account locked after 5 failed login attempts |
 | **Storage** | Passwords must be salted and hashed with an approved password hashing scheme |
-| **Multi-Factor Auth** | MFA required for privileged or remote system access |
+| **Multi-Factor Auth** | MFA required for all users on all systems. Any exception must be documented, approved, and reviewed at least quarterly |
 
 Service account credentials are rotated as set out in the [Access Control Policy](access-control-policy.md). If a contract, regulation, or standard that applies to you requires scheduled password changes or character rules, follow it for the systems in scope and record the reason.
 

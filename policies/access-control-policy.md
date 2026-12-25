@@ -28,11 +28,11 @@ This policy applies to:
 ### 2. Least Privilege Principle
 
 - Users will be given the minimum level of access required for their role
-- Administrative access must be tightly controlled and reviewed quarterly
+- Administrative access must be tightly controlled and reviewed at least quarterly, and monthly for the most sensitive systems
 
 ### 3. Authentication Requirements
 
-- All users must authenticate using strong passwords and multi-factor authentication (MFA)
+- All users must authenticate using strong passwords and multi-factor authentication (MFA) on all systems. Any exception must be documented, approved, and reviewed at least quarterly
 - Service accounts must be non-interactive and rotated regularly
 
 ### 4. Access Reviews
