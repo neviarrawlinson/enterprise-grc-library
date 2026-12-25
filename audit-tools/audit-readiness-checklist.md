@@ -16,10 +16,10 @@ Use this checklist to prepare your organization for internal or external IT audi
 
 ## Access & Security Controls
 
-- [ ] User access reviews are conducted and logged (quarterly or monthly)
+- [ ] User access reviews are conducted and logged (at least quarterly)
 - [ ] Role-based access control (RBAC) is enforced
-- [ ] Privileged accounts are monitored and reviewed
-- [ ] MFA is enabled for all critical systems
+- [ ] Privileged accounts are monitored and reviewed (at least quarterly, monthly for the most sensitive systems)
+- [ ] MFA is enabled for all users on all systems, with approved exceptions on file
 - [ ] Termination/offboarding processes include access removal
 
 ---

@@ -19,7 +19,7 @@ Use this checklist to validate your organization's readiness for a SOC 2 Type I 
 - [ ] Formal Information Security Policy approved by leadership
 - [ ] Acceptable Use Policy communicated to staff
 - [ ] Endpoint protection and patch management in place
-- [ ] Multi-factor authentication (MFA) enforced on critical systems
+- [ ] Multi-factor authentication (MFA) enforced for all users, with approved exceptions on file
 - [ ] Role-based access controls defined and enforced
 - [ ] Logical and physical access reviews performed regularly
 - [ ] Vendor risk assessments completed and documented
