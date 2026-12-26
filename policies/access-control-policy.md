@@ -37,7 +37,7 @@ This policy applies to:
 
 ### 4. Access Reviews
 
-- Quarterly access reviews must be conducted for all high-risk systems
+- Access must be reviewed at least quarterly for all systems. Quarterly means at least every 90 days
 - Reviews will be documented and retained for audit purposes
 
 ### 5. Termination and Revocation
